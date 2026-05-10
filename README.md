@@ -3,6 +3,7 @@
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
 ![Lighthouse](https://img.shields.io/badge/Lighthouse-F44B21?style=flat&logo=lighthouse&logoColor=white)
+[![CI (Reliability Check)](https://github.com/Hawsome/web-asset-triage/actions/workflows/node.js.yml/badge.svg)](https://github.com/Hawsome/web-asset-triage/actions/workflows/node.js.yml)
 
 ## The Problem
 Standard performance tools give you a score, but they don't give you a solution. High-traffic platforms often suffer from "Plugin Bloat", unnecessary JavaScript and CSS loading on pages where they aren't needed. Manually identifying these assets across a 100-page sitemap is a multi-day task.
